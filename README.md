@@ -115,11 +115,16 @@ drone_telemetry/
 
 ## Screenshots
 
+### Drone Telemetry System - Web Interface
+
+![Drone Telemetry Dashboard](screenshot.png)
+
 The web interface provides a professional, modern dashboard similar to commercial drone control systems, featuring:
 - Real-time telemetry gauges
 - GPS tracking visualization
 - Professional dark theme
 - Responsive layout
+- Live data updates every second
 
 ## Browser Compatibility
 
